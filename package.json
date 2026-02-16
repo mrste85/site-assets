@@ -1,0 +1,6 @@
+{
+  "name": "site-assets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shared image assets CDN for client websites"
+}
